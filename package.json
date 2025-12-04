@@ -1,0 +1,30 @@
+{
+  "name": "sparse-merkle-tree-example",
+  "version": "1.0.0",
+  "description": "A production-ready implementation of Sparse Merkle Tree in TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "keywords": [
+    "merkle-tree",
+    "sparse-merkle-tree",
+    "cryptography",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "keccak256": "^1.0.6"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.1",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
